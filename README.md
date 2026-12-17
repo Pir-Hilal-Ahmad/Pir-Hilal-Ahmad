@@ -1,10 +1,9 @@
-<h2 data-importer="text" align="left"># Hi, I'm Pir Hilal Ahmad
+<h2 data-importer="text" align="left">Hi, I'm Pir Hilal Ahmad</h2>
 
 **Web Developer | Computer Applications Educator**  
 📍 Kupwara, Jammu & Kashmir, India
 
-I'm a Computer Applications educator and web developer focused on Python, IoT, and modern web technologies. I bridge industry-relevant development skills with hands-on teaching to help students build real-world projects with confidence.</h2>
-
+I'm a Computer Applications educator and web developer focused on Python, IoT, and modern web technologies. I bridge industry-relevant development skills with hands-on teaching to help students build real-world projects with confidence.
 ###
 
 <img data-importer="image" align="right" height="139" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3azl3dGczczdrM3c4d2FqcmxkajB0MzZiZTVpeTNnZHhmZmZpYjl0dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7budMRwZvNGJ3pyE/giphy.gif"  />
