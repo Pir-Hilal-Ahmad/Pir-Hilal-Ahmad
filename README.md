@@ -14,7 +14,6 @@ I'm a Computer Applications educator and web developer focused on Python, IoT, a
 **Connect:** [pirhilal102@gmail.com](mailto:pirhilal102@gmail.com) · [LinkedIn](https://www.linkedin.com/) · [Portfolio](https://your-portfolio-link.com)
 ###
 
-<img data-importer="image" align="right" height="139" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3azl3dGczczdrM3c4d2FqcmxkajB0MzZiZTVpeTNnZHhmZmZpYjl0dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7budMRwZvNGJ3pyE/giphy.gif"  />
 
 ###
 
