@@ -35,7 +35,12 @@
 
 ### 👨‍💻 About Me
 
-<img align="right" width="220" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding GIF" />
+<img align="right" width="240" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding GIF" />
 
 - 📍 Based in **Kupwara, Jammu & Kashmir, India**
-- 🔭 Working as **Educator / Lecturer**
+- 🔭 Working as **Educator / Lecturer** at **Government Degree College Handwara**
+- 🏫 Previously served as **Assistant Professor** at **Vivekananda Global University** & **Educator / Lecturer** at **GDC Kupwara**
+- 🎓 **MCA** from Islamic University of Science & Technology (IUST) · **BCA** from University of Kashmir
+- 💡 Focused on **Python, IoT, Web Development, AI/ML, and Data Science**
+- ⚡ Passionate about combining industry-relevant development skills with hands-on teaching to help students build real-world projects
+<br clear="right"/>
