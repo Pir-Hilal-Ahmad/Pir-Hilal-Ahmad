@@ -10,9 +10,18 @@ I'm a Computer Applications educator and web developer focused on Python, IoT, a
 
 ###
 
+
+###
+- **Current Role:** Educator / Lecturer, Government Degree College Handwara *(previously Assistant Professor, VGU)*
+- **Stack:** Python, Java, C/C++, JavaScript, HTML/CSS, Bootstrap, SQL/MySQL, Git
+- **Focus Areas:** Web Development, IoT, AI/ML, Data Science, DSA
+- **Education:** MCA (IUST) · BCA (University of Kashmir)
+- **Certifications:** AWS Academy Educator · Python 101 for Data Science · Java (Coursera) · IoT (Simplilearn)
+
+**Connect:** [pirhilal102@gmail.com](mailto:pirhilal102@gmail.com) · [LinkedIn](https://www.linkedin.com/) · [Portfolio](https://your-portfolio-link.com)
+```[cite: 1, 2]
 <div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
+ 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
@@ -53,12 +62,3 @@ I'm a Computer Applications educator and web developer focused on Python, IoT, a
   </a>
 </div>
 
-###
-- **Current Role:** Educator / Lecturer, Government Degree College Handwara *(previously Assistant Professor, VGU)*
-- **Stack:** Python, Java, C/C++, JavaScript, HTML/CSS, Bootstrap, SQL/MySQL, Git
-- **Focus Areas:** Web Development, IoT, AI/ML, Data Science, DSA
-- **Education:** MCA (IUST) · BCA (University of Kashmir)
-- **Certifications:** AWS Academy Educator · Python 101 for Data Science · Java (Coursera) · IoT (Simplilearn)
-
-**Connect:** [pirhilal102@gmail.com](mailto:pirhilal102@gmail.com) · [LinkedIn](https://www.linkedin.com/) · [Portfolio](https://your-portfolio-link.com)
-```[cite: 1, 2]
