@@ -1,16 +1,15 @@
-## Hi there 👋
+# Pir Hilal Ahmad
 
-<!--
-**Pir-Hilal-Ahmad/Pir-Hilal-Ahmad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web Developer | Computer Applications Educator**  
+📍 Kupwara, Jammu & Kashmir, India
 
-Here are some ideas to get you started:
+Educator and web developer focused on Python, IoT, and modern web technologies—combining hands-on development with practical teaching.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Current Role:** Educator / Lecturer, Government Degree College Handwara *(previously Assistant Professor, VGU)*
+- **Stack:** Python, Java, C/C++, JavaScript, HTML/CSS, Bootstrap, SQL/MySQL, Git
+- **Focus Areas:** Web Development, IoT, AI/ML, Data Science, DSA
+- **Education:** MCA (IUST) · BCA (University of Kashmir)
+- **Certifications:** AWS Academy Educator · Python 101 for Data Science · Java (Coursera) · IoT (Simplilearn)
+
+**Connect:** [pirhilal102@gmail.com](mailto:pirhilal102@gmail.com) · [LinkedIn](https://www.linkedin.com/) · [Portfolio](https://your-portfolio-link.com)
+```[cite: 1, 2]
