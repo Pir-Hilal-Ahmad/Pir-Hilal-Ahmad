@@ -1,4 +1,9 @@
-<h2 data-importer="text" align="left">Hi 👋</h2>
+<h2 data-importer="text" align="left"># Hi, I'm Pir Hilal Ahmad
+
+**Web Developer | Computer Applications Educator**  
+📍 Kupwara, Jammu & Kashmir, India
+
+I'm a Computer Applications educator and web developer focused on Python, IoT, and modern web technologies. I bridge industry-relevant development skills with hands-on teaching to help students build real-world projects with confidence.</h2>
 
 ###
 
@@ -50,3 +55,11 @@
 </div>
 
 ###
+- **Current Role:** Educator / Lecturer, Government Degree College Handwara *(previously Assistant Professor, VGU)*
+- **Stack:** Python, Java, C/C++, JavaScript, HTML/CSS, Bootstrap, SQL/MySQL, Git
+- **Focus Areas:** Web Development, IoT, AI/ML, Data Science, DSA
+- **Education:** MCA (IUST) · BCA (University of Kashmir)
+- **Certifications:** AWS Academy Educator · Python 101 for Data Science · Java (Coursera) · IoT (Simplilearn)
+
+**Connect:** [pirhilal102@gmail.com](mailto:pirhilal102@gmail.com) · [LinkedIn](https://www.linkedin.com/) · [Portfolio](https://your-portfolio-link.com)
+```[cite: 1, 2]
