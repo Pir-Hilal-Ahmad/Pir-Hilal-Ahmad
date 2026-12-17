@@ -5,13 +5,6 @@
 
 I'm a Computer Applications educator and web developer focused on Python, IoT, and modern web technologies. I bridge industry-relevant development skills with hands-on teaching to help students build real-world projects with confidence.
 ###
-
-
-
-###
-
-
-###
 - **Current Role:** Educator / Lecturer, Government Degree College Handwara *(previously Assistant Professor, VGU)*
 - **Stack:** Python, Java, C/C++, JavaScript, HTML/CSS, Bootstrap, SQL/MySQL, Git
 - **Focus Areas:** Web Development, IoT, AI/ML, Data Science, DSA
@@ -19,8 +12,12 @@ I'm a Computer Applications educator and web developer focused on Python, IoT, a
 - **Certifications:** AWS Academy Educator · Python 101 for Data Science · Java (Coursera) · IoT (Simplilearn)
 
 **Connect:** [pirhilal102@gmail.com](mailto:pirhilal102@gmail.com) · [LinkedIn](https://www.linkedin.com/) · [Portfolio](https://your-portfolio-link.com)
-```[cite: 1, 2]
+###
+
 <img data-importer="image" align="right" height="139" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3azl3dGczczdrM3c4d2FqcmxkajB0MzZiZTVpeTNnZHhmZmZpYjl0dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3o7budMRwZvNGJ3pyE/giphy.gif"  />
+
+###
+
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
   <img width="12" />
@@ -64,3 +61,4 @@ I'm a Computer Applications educator and web developer focused on Python, IoT, a
   </a>
 </div>
 
+###
