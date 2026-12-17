@@ -1,11 +1,41 @@
-<div data-importer="image" align="center">
-  <img data-importer="image" height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Pir%20Hilal%20Ahmad&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Computer%20Applications%20Educator&descAlignY=60&descSize=18" width="100%" />
 </div>
 
-###
-
-<div data-importer="socials" align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+<!-- Animated Typing Subtitle -->
+<div align="center">
+  <a href="https://github.com/Pir-Hilal-Ahmad">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Educator+%2F+Lecturer+%40+GDC+Handwara;Python+%7C+IoT+%7C+Web+Development+%7C+AI%2FML;Bridging+Theory+with+Real-World+Projects" alt="Typing SVG" />
   </a>
-  <img src="
+</div>
+
+<br/>
+
+<!-- Social Badges -->
+<div align="center">
+  <a href="mailto:pirhilal102@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Pir-Hilal-Ahmad">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://YOUR_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Pir-Hilal-Ahmad&style=for-the-badge&color=0e75b6" alt="Profile Views" />
+</div>
+
+<br/>
+
+---
+
+### 👨‍💻 About Me
+
+<img align="right" width="220" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding GIF" />
+
+- 📍 Based in **Kupwara, Jammu & Kashmir, India**
+- 🔭 Working as **Educator / Lecturer**
