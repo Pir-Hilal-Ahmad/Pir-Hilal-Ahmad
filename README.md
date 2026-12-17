@@ -35,7 +35,6 @@
 
 ### 👨‍💻 About Me
 
-<img align="right" width="240" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" alt="Coding GIF" />
 
 - 📍 Based in **Kupwara, Jammu & Kashmir, India**
 - 🔭 Working as **Educator / Lecturer** at **Government Degree College Handwara**
