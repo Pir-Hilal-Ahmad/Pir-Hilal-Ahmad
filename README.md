@@ -6,7 +6,7 @@
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/Pir-Hilal-Ahmad">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Educator+%2F+Assitant Professor +%40+GDC+Handwara;Python+%7C+IoT+%7C+Web+Development+%7C+AI%2FML;Bridging+Theory+with+Real-World+Projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Educator+%2F+Assitant Professor+%40+GDC+Handwara;Python+%7C+IoT+%7C+Web+Development+%7C+AI%2FML;Bridging+Theory+with+Real-World+Projects" alt="Typing SVG" />
   </a>
 </div>
 
