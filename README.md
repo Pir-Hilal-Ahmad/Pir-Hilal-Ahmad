@@ -6,7 +6,7 @@
 <!-- Animated Typing Subtitle -->
 <div align="center">
   <a href="https://github.com/Pir-Hilal-Ahmad">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Educator+%2F+Lecturer+%40+GDC+Handwara;Python+%7C+IoT+%7C+Web+Development+%7C+AI%2FML;Bridging+Theory+with+Real-World+Projects" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Educator+%2F+Assitant Professor +%40+GDC+Handwara;Python+%7C+IoT+%7C+Web+Development+%7C+AI%2FML;Bridging+Theory+with+Real-World+Projects" alt="Typing SVG" />
   </a>
 </div>
 
@@ -37,7 +37,7 @@
 
 
 - 📍 Based in **Kupwara, Jammu & Kashmir, India**
-- 🔭 Working as **Educator / Lecturer** at **Government Degree College Handwara**
+- 🔭 Working as **Assistant Professor** at **Government Degree College Handwara**
 - 🏫 Previously served as **Assistant Professor** at **Vivekananda Global University** & **Educator / Lecturer** at **GDC Kupwara**
 - 🎓 **MCA** from Islamic University of Science & Technology (IUST) · **BCA** from University of Kashmir
 - 💡 Focused on **Python, IoT, Web Development, AI/ML, and Data Science**
