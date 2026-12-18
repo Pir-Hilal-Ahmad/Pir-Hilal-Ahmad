@@ -43,4 +43,3 @@
 - 💡 Focused on **Python, IoT, Web Development, AI/ML, and Data Science**
 - ⚡ Passionate about combining industry-relevant development skills with hands-on teaching to help students build real-world projects
 <br clear="right"/>
-correct this code at animations
