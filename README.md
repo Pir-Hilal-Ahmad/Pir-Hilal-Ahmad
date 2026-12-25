@@ -42,5 +42,6 @@
 - 🎓 **MCA** from Islamic University of Science & Technology (IUST) · **BCA** from University of Kashmir
 - 💡 Focused on **Python, IoT, Web Development, AI/ML, and Data Science**
 - ⚡ Passionate about combining industry-relevant development skills with hands-on teaching to help students build real-world projects
--     OmniLibrary: <a href="https://omni-library-eight.vercel.app/">    </a>
+- OmniLibrary: [OmniShelf / Omni Library](https://omni-library-eight.vercel.app/)
+
 <br clear="right"/>
