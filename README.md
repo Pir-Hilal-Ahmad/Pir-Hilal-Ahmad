@@ -23,7 +23,7 @@
   <a href="https://github.com/Pir-Hilal-Ahmad">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="portfolio-q9au.onrender.com">
+  <a href="https://portfolio-q9au.onrender.com/">
     <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Pir-Hilal-Ahmad&style=for-the-badge&color=0e75b6" alt="Profile Views" />
